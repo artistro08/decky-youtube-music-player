@@ -1,6 +1,10 @@
 {
   "name": "decky-youtube-music",
   "version": "0.1.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artistro08/decky-youtube-music-player.git"
+  },
   "description": "A standalone Decky Loader plugin to play YouTube Music directly on your Steam Deck.",
   "type": "module",
   "scripts": {
